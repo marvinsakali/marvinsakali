@@ -1,5 +1,22 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+# ## 💫 About Me
+
+🔭 **I'm currently working on**
+Building full-stack web applications with **React, Node.js, Express, and MongoDB**, while developing geospatial and data-driven solutions.
+
+👯 **I'm looking to collaborate on**
+Open-source projects, GIS applications, backend APIs, full-stack web development, and data analytics projects.
+
+🤝 **I'm looking for help with**
+Scalable backend architecture, cloud deployment, DevOps, system design, and advanced geospatial engineering.
+
+🌱 **I'm currently learning**
+Advanced backend development, authentication & security, database optimization, cloud technologies, and modern software architecture.
+
+💬 **Ask me about**
+JavaScript, React, Node.js, Express, MongoDB, Python, SQL, GIS, Google Earth Engine, API development, and web application architecture.
+
+⚡ **Fun fact**
+I enjoy combining geospatial technology with software engineering to build practical solutions that solve real-world problems.
 
 
 # 💻 Tech Stack:
