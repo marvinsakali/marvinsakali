@@ -1,7 +1,7 @@
 # ## 💫 About Me
 
 🔭 **I'm currently working on**
-Building full-stack web applications with **React, Node.js, Express, and MongoDB**, while developing geospatial and data-driven solutions.
+Building full-stack web applications with **React, Node.js, Express, and MongoDB**, while developing geospatial and data-driven solutions. Learning data science.
 
 👯 **I'm looking to collaborate on**
 Open-source projects, GIS applications, backend APIs, full-stack web development, and data analytics projects.
