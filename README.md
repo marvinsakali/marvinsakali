@@ -1,9 +1,8 @@
-# ## 💫 About Me
 # Hi, I'm Marvin Sakali Ogajo
 
 Geospatial and software developer with a background in Geographic Information Systems, focused on building data-driven applications, scalable software systems, and practical spatial solutions.
 
-I build at the intersection of **GIS**, **Data Science**, and **Full-Stack Development**, using **Python**, **SQL**, **JavaScript**, **React**, **Django**, **Node.js**, and **PostGIS** to transform complex data into actionable insights and functional software.
+I build at the intersection of **GIS**, **Data Science**, and **Full-Stack Development**, using **Python**, **SQL**, **JavaScript**, **React**, **Django**, **Node.js**, and **PostGIS** to transform complex data into actionable insights and functional software.  I also use GitHub Copilot and AI-assisted development to accelerate delivery while maintaining strong testing, review, and production-readiness standards.
 
 My interests span spatial analytics, Earth observation, data engineering, applied artificial intelligence, and cloud-native applications.
 
@@ -18,8 +17,6 @@ My interests span spatial analytics, Earth observation, data engineering, applie
 
 ## Selected engineering work
 
-- **GeoSignal** — Developing a browser-first geospatial analytics platform designed for real-time spatial data exploration and analysis.
-- **EcoTrace** — Geospatial application leveraging satellite imagery and Google Earth Engine for environmental analysis and vegetation monitoring.
 - **Atlas** — A geospatial developer portfolio designed around a unified spatial data model, interactive maps, and searchable content.
 - **Project Management Platform** — Full-stack application featuring workspace management, team collaboration, task tracking, authentication, and event-driven workflows.
 - **AI Resume Builder** — AI-powered application for resume creation, content enhancement, and customizable templates.
