@@ -1,22 +1,62 @@
 # ## 💫 About Me
+# Hi, I'm Marvin Sakali Ogajo
 
-🔭 **I'm currently working on**
-Building full-stack web applications with **React, Node.js, Express, and MongoDB**, while developing geospatial and data-driven solutions. Learning data science.
+Geospatial and software developer with a background in Geographic Information Systems, focused on building data-driven applications, scalable software systems, and practical spatial solutions.
 
-👯 **I'm looking to collaborate on**
-Open-source projects, GIS applications, backend APIs, full-stack web development, and data analytics projects.
+I build at the intersection of **GIS**, **Data Science**, and **Full-Stack Development**, using **Python**, **SQL**, **JavaScript**, **React**, **Django**, **Node.js**, and **PostGIS** to transform complex data into actionable insights and functional software.
 
-🤝 **I'm looking for help with**
-Scalable backend architecture, cloud deployment, DevOps, system design, and advanced geospatial engineering.
+My interests span spatial analytics, Earth observation, data engineering, applied artificial intelligence, and cloud-native applications.
 
-🌱 **I'm currently learning**
-Advanced backend development, authentication & security, database optimization, cloud technologies, and modern software architecture.
+## What I work on
 
-💬 **Ask me about**
-JavaScript, React, Node.js, Express, MongoDB, Python, SQL, GIS, Google Earth Engine, API development, and web application architecture.
+- Full-stack application development and REST API design
+- Geospatial analysis, spatial databases, and interactive web mapping
+- Data analytics, machine learning, and predictive modelling
+- Earth observation, remote sensing, and environmental monitoring
+- Data pipelines, workflow automation, and database engineering
+- AI-powered applications and geospatial software products
 
-⚡ **Fun fact**
-I enjoy combining geospatial technology with software engineering to build practical solutions that solve real-world problems.
+## Selected engineering work
+
+- **GeoSignal** — Developing a browser-first geospatial analytics platform designed for real-time spatial data exploration and analysis.
+- **EcoTrace** — Geospatial application leveraging satellite imagery and Google Earth Engine for environmental analysis and vegetation monitoring.
+- **Atlas** — A geospatial developer portfolio designed around a unified spatial data model, interactive maps, and searchable content.
+- **Project Management Platform** — Full-stack application featuring workspace management, team collaboration, task tracking, authentication, and event-driven workflows.
+- **AI Resume Builder** — AI-powered application for resume creation, content enhancement, and customizable templates.
+- **Agricultural Data Analytics** — Professional internship experience at Pula Advisors, applying GIS and Python to agricultural data analysis and spatial visualization.
+
+## Core technologies
+
+**Programming & Data Science**
+
+`Python` `JavaScript` `TypeScript` `SQL` `Pandas` `NumPy` `Scikit-learn`
+
+**Software Engineering**
+
+`React` `Django` `Django REST Framework` `Node.js` `Express.js` `Tailwind CSS` `REST APIs`
+
+**Geospatial Engineering**
+
+`QGIS` `ArcGIS` `PostGIS` `GeoPandas` `GDAL` `Google Earth Engine` `MapLibre GL` `Leaflet`
+
+**Databases & Infrastructure**
+
+`PostgreSQL` `MongoDB` `MySQL` `Prisma` `Git` `GitHub` `Vercel`
+
+## Current focus
+
+- Building production-ready, data-intensive software applications.
+- Deepening my expertise in data science, machine learning, and data engineering.
+- Exploring the intersection of geospatial intelligence and artificial intelligence.
+- Developing software products that solve real-world problems.
+
+## Connect
+
+- [LinkedIn](YOUR_LINKEDIN_URL)
+- [GitHub](YOUR_GITHUB_URL)
+- [Portfolio](YOUR_PORTFOLIO_URL)
+
+> Building at the intersection of geography, data, and software — turning complex problems into practical solutions.
 
 
 # 💻 Tech Stack:
